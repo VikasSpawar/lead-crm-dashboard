@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors - Student Khabri Theme */
+  --color-brand-yellow: #FFBC00;
+  --color-brand-orange: #FF7800;
+  --color-brand-dark: #2d2d2d;
+  
+  /* Usage: bg-gradient-to-b from-brand-yellow to-brand-orange */
+  
+  /* Font Family */
+  --font-sans: "Poppins", "sans-serif";
+}
+
+/* Base Styles */
+body {
+  background-color: #f8f9fa; /* Light Gray Background */
+  font-family: var(--font-sans);
+}
+
+/* Custom Components for Reusability */
+@layer components {
+  /* The Main "Hero" Card with Orange Gradient */
+  .brand-gradient {
+    background: linear-gradient(185deg, var(--color-brand-yellow) 0%, var(--color-brand-orange) 100%);
+  }
+  
+  /* The "Active" Sidebar Item */
+  .nav-item-active {
+    color: white;
+    border-radius: 0 8px 8px 0; /* Rounded only on the right */
+  }
+
+  /* Ghost Button (White Outline) */
+  .btn-ghost {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    transition: all 0.2s;
+  }
+  .btn-ghost:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+}
